@@ -1,0 +1,1 @@
+meta-bistro can be built to run as a virtual image with qemu. These instructions tell you how.
